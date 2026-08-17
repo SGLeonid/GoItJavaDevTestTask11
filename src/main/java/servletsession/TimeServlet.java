@@ -29,6 +29,10 @@ public class TimeServlet extends HttpServlet {
     private TemplateEngine templateEngine;
     private ClassLoaderTemplateResolver resolver;
 
+    // If you use Smart Tomcat plugin, don't forget to set the classpath to
+    // GoItJavaDevTestTask11.main instead of GoItJavaDevTestTask11 so that
+    // Thymeleaf template resolver runs correctly
+
     @Override
     public void init() {
         // Setup Thymeleaf template engine and file template resolver here
